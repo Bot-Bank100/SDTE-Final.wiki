@@ -46,11 +46,23 @@
 ## Technical
 ### Front-end
 ![](https://github.com/Bot-Bank100/SDTE-Final/blob/main/wiki%20image/Front-end.png)
-### Back-end
+### Back-end 
 ![](https://github.com/Bot-Bank100/SDTE-Final/blob/main/wiki%20image/Back-end.png)
 ### Database
 ![](https://github.com/Bot-Bank100/SDTE-Final/blob/main/wiki%20image/Database.png)
 
+## การสร้างข้อมูลใน MongoDB
+ใน Github จะมีไฟล์ข้อมูล json 2 ไฟล์ ชื่อว่า "bangkokCourses" และ "chumphonCourses"  
+ใน mongoDB ให้สร้าง Database ชื่อว่า "SDTE" และสร้าง 2 Collections คือ "Courses" และ "ChumphonCourses"  
+เพิ่มข้อมูลเข้าไป "bangkokCourses" => "Courses" และ "chumphonCourses" => "ChumphonCourses"  
+
+## Docker Port
+### Front-end
+9080
+### Back-end
+3080
+### MongoDB
+8000
 ***
 
 ## Project Management Tool
@@ -58,3 +70,4 @@
 
 มีการแบ่งงานออกเป็น 4 ส่วน ได้แก่ Front-end Back-end Database และ Testing โดยมีการใส่ Label ไว้ในแต่ละ Task เพื่อบ่งบอกว่าเป็นส่วนไหน  
 https://trello.com/invite/b/6anUzqk6/d344b2b499b67ee9bce87d73cacd03ed/stde-final
+

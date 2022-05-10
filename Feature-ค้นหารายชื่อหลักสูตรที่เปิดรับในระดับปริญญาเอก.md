@@ -68,6 +68,6 @@
 ## Project Management Tool
 > Trello
 
-มีการแบ่งงานออกเป็น 4 ส่วน ได้แก่ Front-end Back-end Database และ Testing โดยมีการใส่ Label ไว้ในแต่ละ Task เพื่อบ่งบอกว่าเป็นส่วนไหน  
+มีการแบ่งงานออกเป็น 6 ส่วน ได้แก่ Front-end Back-end Database Testing Docker และ Jenkins โดยมีการใส่ Label ไว้ในแต่ละ Task เพื่อบ่งบอกว่าเป็นส่วนไหน  
 https://trello.com/invite/b/6anUzqk6/d344b2b499b67ee9bce87d73cacd03ed/stde-final
 

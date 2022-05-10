@@ -50,3 +50,10 @@
 ![](https://github.com/Bot-Bank100/SDTE-Final/blob/main/wiki%20image/Back-end.png)
 ### Database
 ![](https://github.com/Bot-Bank100/SDTE-Final/blob/main/wiki%20image/Database.png)
+
+***
+
+## Project Management Tool
+> Trello
+
+https://trello.com/invite/b/6anUzqk6/d344b2b499b67ee9bce87d73cacd03ed/stde-final
